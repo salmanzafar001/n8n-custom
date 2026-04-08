@@ -13,5 +13,3 @@ RUN npm init -y && \
 WORKDIR /usr/local/lib/node_modules/n8n
 
 ENV N8N_CUSTOM_EXTENSIONS=/custom
-
-RUN npm install n8n-nodes-whatsapp-web
